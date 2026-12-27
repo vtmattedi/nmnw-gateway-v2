@@ -28,3 +28,7 @@ idf.py build
 GPIO 5-19 belong to Ethernet: do not use them for anything else.
 
 The radio is only for ESP-NOW, so the gateway picks its channel (`GW_ESPNOW_CHANNEL` in menuconfig, default 9) and stays on it. Children search every channel and find it.
+
+## License
+
+Licensed under the GNU Affero General Public License, Version 3. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Third-party dependencies retain their respective licenses.
