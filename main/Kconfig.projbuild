@@ -1,0 +1,11 @@
+menu "NightMare gateway v2"
+
+    config GW_ESPNOW_CHANNEL
+        int "ESP-NOW channel"
+        range 1 13
+        default 9
+        help
+            The radio carries ESP-NOW only, so this gateway picks the channel
+            and stays on it. Children search every channel and find it.
+
+endmenu
